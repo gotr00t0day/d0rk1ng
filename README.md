@@ -1,11 +1,4 @@
-# d0rk1ng
 # The Complete Guide to Dorking for Bug Bounty Hunters
-
-**Author:** c0d3Ninja  
-**Date:** January 2025  
-**Version:** 1.0
-
----
 
 ## Table of Contents
 
